@@ -24,7 +24,7 @@ Optionally, you may enter your passwords in the configuration, although if I wer
 ## Installation
 
 ```bash
-$ npm install --global burrow
+$ npm i -g @aegyed/burrow
 ```
 
 ## Configuration
@@ -208,4 +208,4 @@ Use `Ctrl+C` to stop
 
 ## License
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+[Apache Licence 2.0](http://www.apache.org/licenses/LICENSE-2.0).
