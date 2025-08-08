@@ -2,7 +2,7 @@
 /dist
 /node_modules
 /build
-burrow-*.tgz
+*burrow-*.tgz
 .burrowConfig.*
 
 # Logs
