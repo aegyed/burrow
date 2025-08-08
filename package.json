@@ -1,5 +1,5 @@
 {
-  "name": "@aegyed/burrow",
+  "name": "@arpadegyed/burrow",
   "version": "1.0.0",
   "description": "Burrow is a simple tool to start many preconfigured SSH tunnels at once",
   "repository": {

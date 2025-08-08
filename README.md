@@ -24,7 +24,7 @@ Optionally, you may enter your passwords in the configuration, although if I wer
 ## Installation
 
 ```bash
-$ npm i -g @aegyed/burrow
+$ npm i -g @arpadegyed/burrow
 ```
 
 ## Configuration
